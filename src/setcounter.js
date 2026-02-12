@@ -1,0 +1,17 @@
+import React, { useState } from "react";
+function LikeButton (){
+    const [likes, setLikes] = useState(0);
+    
+function handleLike(){
+    setLikes (prev => prev+1)
+}
+
+return (
+    <div>
+    <h2>Likes : {likes}</h2>
+    <button onClick={handleLike}>Like </button>
+    </div>
+
+)
+}
+export default LikeButton;
